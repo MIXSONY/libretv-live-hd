@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="International News HD",RT News 720p
+https://rt-glb.rttv.com/dvr/rtnews/playlist_2500Kb.m3u8
+#EXTINF:-1 group-title="International News HD",NHK WORLD JAPAN HD (720p/1080p adaptive)
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 group-title="International News HD",TRT World (HD source)
+https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
