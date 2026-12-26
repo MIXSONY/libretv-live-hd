@@ -5,3 +5,13 @@ https://rt-glb.rttv.com/dvr/rtnews/playlist_2500Kb.m3u8
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 #EXTINF:-1 group-title="International News HD",TRT World (HD source)
 https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 group-title="International News HD",RT Documentary 720p
+https://rt-rtd.rttv.com/live/rtdoc/playlist_2500Kb.m3u8
+#EXTINF:-1 group-title="International News HD",BX Culture (720p available, adaptive)
+https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8
+#EXTINF:-1 group-title="International News HD",BX Inform (720p available, adaptive)
+https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8
+#EXTINF:-1 group-title="International News HD",BX Inspire (720p available, adaptive)
+https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
+#EXTINF:-1 group-title="International News HD",BX Omni (720p available, adaptive)
+https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
